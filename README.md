@@ -1,26 +1,26 @@
-# spectactic marketplace
+# spectastic marketplace
 
 A Claude Code plugin marketplace for spec-driven development tooling — skills, UIs, and adjacent utilities that make working with constitution / spec / plan / tasks / implement workflows tighter.
 
 ## Add this marketplace
 
 ```
-/plugin marketplace add spectactic/marketplace
+/plugin marketplace add spectastic/marketplace
 ```
 
 After adding, plugins below can be installed by name.
 
 ## Plugins
 
-### [`spectactic-debugger`](https://github.com/spectactic/spectactic-debugger-skill)
+### [`spectastic-debugger`](https://github.com/spectastic/spectastic-debugger-skill)
 
 Staff-engineer triage skill for SpecKit-style spec-driven development. Classifies defects by layer (constitution / spec / plan / cross-spec / implementation) and proposes the fix at the highest layer that needed to change. Produces a structured Triage Report.
 
 ```
-/plugin install spectactic-debugger
+/plugin install spectastic-debugger
 ```
 
-Pinned to [`v0.1.0`](https://github.com/spectactic/spectactic-debugger-skill/releases/tag/v0.1.0).
+Pinned to [`v0.1.1`](https://github.com/spectastic/spectastic-debugger-skill/releases/tag/v0.1.1).
 
 ## Updating a plugin's pin
 
@@ -29,7 +29,7 @@ This marketplace pins each plugin to a specific tag and SHA for reproducibility.
 1. Cut the new tag in the plugin's own repo.
 2. Update the `ref` and `sha` fields for that plugin in `.claude-plugin/marketplace.json`.
 3. Commit and push to this marketplace repo.
-4. Users can pick up the new pin with `/plugin marketplace update spectactic`.
+4. Users can pick up the new pin with `/plugin marketplace update spectastic`.
 
 ## Adding a new plugin
 

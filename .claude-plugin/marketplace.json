@@ -1,25 +1,25 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "spectactic",
+  "name": "spectastic",
   "description": "Skills, UIs, and tooling for spec-driven development.",
   "owner": {
-    "name": "spectactic"
+    "name": "spectastic"
   },
   "plugins": [
     {
-      "name": "spectactic-debugger",
+      "name": "spectastic-debugger",
       "description": "Staff-engineer triage skill for SpecKit-style spec-driven development. Classifies defects by layer (constitution / spec / plan / cross-spec / implementation) and proposes the fix at the highest layer that needed to change. Produces a structured Triage Report.",
       "author": {
-        "name": "spectactic"
+        "name": "spectastic"
       },
       "category": "development",
       "source": {
         "source": "url",
-        "url": "https://github.com/spectactic/spectactic-debugger-skill.git",
-        "ref": "v0.1.0",
-        "sha": "a9d261019d59b591badd153fd3d22ed78472f7c1"
+        "url": "https://github.com/spectastic/spectastic-debugger-skill.git",
+        "ref": "v0.1.1",
+        "sha": "c539566cfac7054952cefe8f3ed32d04843fe036"
       },
-      "homepage": "https://github.com/spectactic/spectactic-debugger-skill"
+      "homepage": "https://github.com/spectastic/spectastic-debugger-skill"
     }
   ]
 }
